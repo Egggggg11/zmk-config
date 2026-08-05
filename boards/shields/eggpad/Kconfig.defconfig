@@ -1,0 +1,6 @@
+if SHIELD_EGGPAD
+
+config ZMK_KEYBOARD_NAME
+    default "EggPad"
+
+endif
